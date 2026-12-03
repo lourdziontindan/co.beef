@@ -1,265 +1,153 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CO.BEEF Burger | Homemade Burgers</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CO.BEEF Burger — homemade and freshly made beef patties in Tramo corner EDSA, Pasay City.">
+  <title>CO.BEEF Burger | Homemade & Freshly Made</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CO.BEEF home">
+      <span class="brand-mark">🍔</span>
+      <span>CO.<b>BEEF</b><small>BURGER</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#location">Location</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
 
-    <!-- NAVIGATION -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">CO.<span>BEEF</span></a>
-
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#menu">Menu</a>
-                <a href="#about">About</a>
-                <a href="#location">Location</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
-
-    <!-- HOME -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <p class="eyebrow">ESTABLISHED 2021</p>
-            <h1>HOMEMADE &<br>FRESHLY MADE<br><span>BEEF PATTIES!</span></h1>
-            <p>Good food. Fresh ingredients. Burgers made with passion.</p>
-            <a href="#menu" class="main-button">EXPLORE OUR MENU</a>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">EST. 2021 · PASAY CITY</p>
+        <h1>Homemade & freshly made <em>beef patties.</em></h1>
+        <p class="hero-text">Good food, generous flavors, and burgers made to satisfy. Drop by CO.BEEF Burger in Tramo, Pasay City.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#menu">Explore the menu</a>
+          <a class="text-link" href="#location">Find our shop <span>↗</span></a>
         </div>
+        <div class="hero-note"><span class="dot"></span> Open Monday–Saturday, 3:30 PM–9:30 PM</div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/menu-promo.webp" alt="CO.BEEF Burger menu and featured burger promotional poster">
+        <div class="image-caption">CO.BEEF BURGER · PASAY CITY</div>
+      </div>
+      <div class="hero-shape shape-one"></div>
+      <div class="hero-shape shape-two"></div>
     </section>
 
-    <!-- MENU -->
-    <section id="menu" class="section">
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">MADE FOR YOUR CRAVINGS</p><h2>Our menu</h2></div>
+        <p>Choose a favorite and check out the CO.BEEF classics.</p>
+      </div>
+
+      <div class="menu-tools">
+        <label class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="Search for a dish..." aria-label="Search menu"></label>
+        <div class="filters" role="group" aria-label="Filter menu">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="burger">Burgers</button>
+          <button class="filter" data-filter="special">Specials</button>
+          <button class="filter" data-filter="sides">Sides</button>
+        </div>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="burger" data-tags="cheese beef">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Covid a.k.a. Cheese Burger</h3><b>₱120</b></div><p>100g beef patty, cheese, lettuce, tomato and secret sauce.</p><span class="tag">Burger</span></div>
+        </article>
+        <article class="menu-card" data-category="burger" data-tags="beef bacon">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Lockdown</h3><b>₱200</b></div><p>150g beef patty, cheese, lettuce, tomato, bacon, caramelized onions, mushrooms and BBQ sauce.</p><span class="tag">Burger</span></div>
+        </article>
+        <article class="menu-card" data-category="burger" data-tags="beef bacon cheese">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Total Lockdown</h3><b>₱360</b></div><p>300g beef patty, double cheese, tomato, bacon, caramelized onions, mushrooms and BBQ sauce.</p><span class="tag">Burger</span></div>
+        </article>
+        <article class="menu-card" data-category="burger" data-tags="chicken">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Chicken Zeneca</h3><b>₱160</b></div><p>Chicken fillet, tomato, lettuce and secret sauce.</p><span class="tag">Chicken</span></div>
+        </article>
+        <article class="menu-card" data-category="burger" data-tags="beef bacon cheese">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Quarantine (all meat)</h3><b>₱240</b></div><p>150g patty, bacon, beef strips, American cheese and mozzarella cheese.</p><span class="tag">Burger</span></div>
+        </article>
+        <article class="menu-card" data-category="burger" data-tags="beef cheese">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Rapid Taste</h3><b>₱240</b></div><p>150g beef patty, deep-fried cheese-stuffed burger and veggie.</p><span class="tag">Burger</span></div>
+        </article>
+        <article class="menu-card" data-category="burger" data-tags="beef bacon mushroom">
+          <div class="food-icon">🍔</div><div class="food-info"><div class="food-title"><h3>Sput Beef</h3><b>₱180</b></div><p>150g beef patty, bacon, cheese and mushroom.</p><span class="tag">Burger</span></div>
+        </article>
+        <article class="menu-card" data-category="special" data-tags="sausage">
+          <div class="food-icon">🌭</div><div class="food-info"><div class="food-title"><h3>Frankliner</h3><b>₱150</b></div><p>Homemade chicken carne, onions, pickles, cheddar cheese and special sausage.</p><span class="tag">Special</span></div>
+        </article>
+        <article class="menu-card" data-category="special" data-tags="beef mushroom">
+          <div class="food-icon">🥖</div><div class="food-info"><div class="food-title"><h3>Swab Taste</h3><b>₱180</b></div><p>100g beef samgyup, caramelized onion and mushroom, topped with creamy cheese.</p><span class="tag">Special</span></div>
+        </article>
+        <article class="menu-card" data-category="sides" data-tags="nachos">
+          <div class="food-icon">🧀</div><div class="food-info"><div class="food-title"><h3>Nacho Variant</h3><b>₱180</b></div><p>Homemade chicken carne, diced onions and tomatoes, nacho cheese/cheddar.</p><span class="tag">Side</span></div>
+        </article>
+        <article class="menu-card" data-category="sides" data-tags="chicken">
+          <div class="food-icon">🍗</div><div class="food-info"><div class="food-title"><h3>Chick Point a.k.a. Chicken Karaage</h3><b>₱465</b></div><p>500g serving.</p><span class="tag">Side</span></div>
+        </article>
+        <article class="menu-card" data-category="sides" data-tags="fries">
+          <div class="food-icon">🍟</div><div class="food-info"><div class="food-title"><h3>French Fries</h3><b>₱65 / ₱180</b></div><p>Solo ₱65 · Family ₱180.</p><span class="tag">Side</span></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No menu items found. Try another search.</p>
+      <p class="menu-footnote">Menu and prices are based on the provided CO.BEEF menu image and may change.</p>
+    </section>
+
+    <section class="promo-band">
+      <div><p class="eyebrow">A LITTLE SOMETHING FOR YOUR CRAVINGS</p><h2>Big flavor. <em>Made fresh.</em></h2><p>Visit the shop and explore the CO.BEEF menu.</p></div>
+      <a class="button button-dark" href="#location">Visit CO.BEEF</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-photo"><img src="assets/storefront.webp" alt="CO.BEEF Burger storefront in Pasay City"></div>
+      <div class="about-copy">
+        <p class="eyebrow">GET TO KNOW US</p>
+        <h2>A neighborhood burger stop.</h2>
+        <p>CO.BEEF Burger is a burger spot established in 2021, serving homemade and freshly made beef patties. Its menu features burger favorites, chicken options, sides, and other satisfying bites.</p>
+        <p>Find us along Tramo corner EDSA in Pasay City. We look forward to welcoming you.</p>
+        <div class="about-facts"><div><b>2021</b><span>Established</span></div><div><b>6 days</b><span>Open weekly</span></div><div><b>3:30–9:30</b><span>PM store hours</span></div></div>
+      </div>
+    </section>
+
+    <section class="location-section" id="location">
+      <div class="section location-inner">
         <div class="section-heading">
-            <p class="eyebrow">FRESHLY MADE FOR YOU</p>
-            <h2>OUR MENU</h2>
-            <p>Discover your next favorite burger.</p>
+          <div><p class="eyebrow">COME BY FOR A BITE</p><h2>Find our shop</h2></div>
+          <p>We’re located in Pasay City, along Tramo corner EDSA.</p>
         </div>
-
-        <!-- SEARCH AND FILTERS -->
-        <div class="menu-tools">
-            <input
-                type="text"
-                id="menuSearch"
-                placeholder="Search for a food..."
-                aria-label="Search menu"
-            >
-
-            <div class="filters">
-                <button class="filter active" data-filter="all">All</button>
-                <button class="filter" data-filter="burger">Burgers</button>
-                <button class="filter" data-filter="special">Specials</button>
-                <button class="filter" data-filter="sides">Sides</button>
-            </div>
+        <div class="location-grid">
+          <div class="location-card">
+            <div class="location-icon">⌖</div><h3>CO.BEEF Burger</h3>
+            <p>Tramo corner EDSA,<br>Pasay City, Philippines</p>
+            <div class="hours"><h4>Opening hours</h4><p><span>Monday – Saturday</span><b>3:30 PM – 9:30 PM</b></p><p><span>Sunday</span><b>Closed</b></p></div>
+            <a class="button button-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tramo+corner+EDSA+Pasay+City">Get directions ↗</a>
+          </div>
+          <div class="map-frame"><iframe title="Map showing Tramo corner EDSA, Pasay City" src="https://www.google.com/maps?q=Tramo%20corner%20EDSA%2C%20Pasay%20City%2C%20Philippines&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
         </div>
-
-        <p id="noResults" class="no-results" hidden>
-            No food found. Try another search.
-        </p>
-
-        <!-- BURGERS -->
-        <div class="category-section" data-section="burger">
-            <h3 class="category-title">BURGERS</h3>
-
-            <div class="menu-container">
-                <article class="menu-card" data-category="burger">
-                    <h4>Covid a.k.a. Cheese Burger</h4>
-                    <p>100g beef patty, cheese, lettuce, tomato, and secret sauce.</p>
-                    <span>₱120</span>
-                </article>
-
-                <article class="menu-card" data-category="burger">
-                    <h4>Lockdown</h4>
-                    <p>150g beef patty, cheese, lettuce, tomato, bacon, caramelized onions, mushrooms, and BBQ sauce.</p>
-                    <span>₱200</span>
-                </article>
-
-                <article class="menu-card" data-category="burger">
-                    <h4>Total Lockdown</h4>
-                    <p>300g beef patty, double cheese, tomato, bacon, caramelized onions, mushrooms, and BBQ sauce.</p>
-                    <span>₱360</span>
-                </article>
-
-                <article class="menu-card" data-category="burger">
-                    <h4>Chicken Zeneca</h4>
-                    <p>Chicken fillet, tomato, lettuce, and secret sauce.</p>
-                    <span>₱160</span>
-                </article>
-            </div>
-        </div>
-
-        <!-- SPECIALS -->
-        <div class="category-section" data-section="special">
-            <h3 class="category-title">SPECIALS</h3>
-
-            <div class="menu-container">
-                <article class="menu-card" data-category="special">
-                    <h4>Quarantine (All Meat)</h4>
-                    <p>150g patty, bacon, beef strips, American cheese, and mozzarella.</p>
-                    <span>₱240</span>
-                </article>
-
-                <article class="menu-card" data-category="special">
-                    <h4>Rapid Taste</h4>
-                    <p>150g beef patty, deep-fried cheese-stuffed burger, and vegetables.</p>
-                    <span>₱240</span>
-                </article>
-
-                <article class="menu-card" data-category="special">
-                    <h4>Sput Beef</h4>
-                    <p>150g beef patty, bacon, cheese, and mushroom.</p>
-                    <span>₱180</span>
-                </article>
-
-                <article class="menu-card" data-category="special">
-                    <h4>Frankliner</h4>
-                    <p>Homemade chicken carne, onions, pickles, cheddar cheese, and special sausage.</p>
-                    <span>₱150</span>
-                </article>
-
-                <article class="menu-card" data-category="special">
-                    <h4>Swab Taste</h4>
-                    <p>100g beef samgyup, caramelized onion, mushroom, and creamy cheese.</p>
-                    <span>₱180</span>
-                </article>
-
-                <article class="menu-card" data-category="special">
-                    <h4>Nacho Variant</h4>
-                    <p>Homemade chicken carne, diced onions and tomatoes, nacho cheese, and cheddar.</p>
-                    <span>₱180</span>
-                </article>
-            </div>
-        </div>
-
-        <!-- SIDES -->
-        <div class="category-section" data-section="sides">
-            <h3 class="category-title">SIDES</h3>
-
-            <div class="menu-container">
-                <article class="menu-card" data-category="sides">
-                    <h4>Chick Point a.k.a. Chicken Karaage</h4>
-                    <p>500g serving of chicken karaage.</p>
-                    <span>₱465</span>
-                </article>
-
-                <article class="menu-card" data-category="sides">
-                    <h4>French Fries - Solo</h4>
-                    <p>A serving of crispy French fries.</p>
-                    <span>₱65</span>
-                </article>
-
-                <article class="menu-card" data-category="sides">
-                    <h4>French Fries - Family</h4>
-                    <p>A family-sized serving of crispy French fries.</p>
-                    <span>₱180</span>
-                </article>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- PROMOTION -->
-    <section class="promo">
-        <div class="promo-content">
-            <p class="eyebrow">MADE FRESH. SERVED WITH PASSION.</p>
-            <h2>YOUR BURGER<br>CRAVINGS START HERE.</h2>
-            <a href="#menu" class="main-button">VIEW OUR MENU</a>
-        </div>
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">LET'S CONNECT</p><h2>Say hello to CO.BEEF.</h2><p>For questions and updates, reach out through our social media pages.</p></div>
+      <div class="social-list">
+        <a href="https://www.facebook.com/cobeefburger" target="_blank" rel="noopener"><span class="social-icon">f</span><span><small>FACEBOOK</small><b>cobeefburger</b></span><span class="arrow">↗</span></a>
+        <a href="https://www.instagram.com/co.beef/" target="_blank" rel="noopener"><span class="social-icon instagram">◎</span><span><small>INSTAGRAM</small><b>@co.beef</b></span><span class="arrow">↗</span></a>
+        <div class="contact-note">Phone number and email address were not included in the provided details.</div>
+      </div>
     </section>
+  </main>
 
-    <!-- ABOUT -->
-    <section id="about" class="section about-section">
-        <div class="about-image">
-            <img src="assets/storefront.webp" alt="CO.BEEF Burger storefront">
-        </div>
-
-        <div class="about-content">
-            <p class="eyebrow">GET TO KNOW US</p>
-            <h2>ABOUT CO.BEEF</h2>
-            <p>
-                CO.BEEF Burger is a burger restaurant established in 2021.
-                We serve homemade burgers made with freshly prepared beef
-                patties and delicious ingredients.
-            </p>
-            <p>
-                Our goal is to give customers a satisfying burger experience
-                with every order.
-            </p>
-        </div>
-    </section>
-
-    <!-- LOCATION -->
-    <section id="location" class="section location-section">
-        <div class="section-heading">
-            <p class="eyebrow">COME VISIT US</p>
-            <h2>OUR LOCATION</h2>
-            <p>Find us and satisfy your burger cravings.</p>
-        </div>
-
-        <div class="location-content">
-            <div class="location-details">
-                <h3>CO.BEEF Burger</h3>
-                <p><strong>Address:</strong><br>
-                    Tramo corner EDSA, Pasay City, Philippines
-                </p>
-
-                <p><strong>Opening Hours:</strong><br>
-                    Monday - Saturday: 3:30 PM - 9:30 PM<br>
-                    Sunday: Closed
-                </p>
-
-                <a
-                    href="https://www.google.com/maps/search/?api=1&query=Tramo+corner+EDSA+Pasay+City+Philippines"
-                    target="_blank"
-                    rel="noopener"
-                    class="main-button"
-                >GET DIRECTIONS</a>
-            </div>
-
-            <div class="map-container">
-                <iframe
-                    src="https://maps.google.com/maps?q=Tramo%20corner%20EDSA%20Pasay%20City%20Philippines&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                    loading="lazy"
-                    title="Map showing CO.BEEF Burger location">
-                </iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section contact-section">
-        <div class="section-heading">
-            <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
-            <h2>CONTACT US</h2>
-            <p>Follow us on social media for updates.</p>
-        </div>
-
-        <div class="contact-links">
-            <a href="https://www.facebook.com/cobeefburger"
-               target="_blank" rel="noopener">
-                Facebook: cobeefburger
-            </a>
-
-            <a href="https://www.instagram.com/co.beef/"
-               target="_blank" rel="noopener">
-                Instagram: @co.beef
-            </a>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <a href="#home" class="logo">CO.<span>BEEF</span></a>
-        <p>Homemade & freshly made beef patties!</p>
-        <p>© 2026 CO.BEEF Burger. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <footer><a class="footer-brand" href="#home">CO.<b>BEEF</b></a><span>Homemade & freshly made beef patties.</span><span>© <span id="year"></span> CO.BEEF Burger</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
-

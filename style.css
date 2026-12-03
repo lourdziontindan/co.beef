@@ -1,1 +1,90 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:#fffaf1;color:#2d2119;font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.site-header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fffaf1;position:sticky;top:0;z-index:10;border-bottom:1px solid #eadbc7}.brand{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-size:24px;letter-spacing:1px}.brand small{display:block;text-align:center;font:700 9px "DM Sans",sans-serif;letter-spacing:4px}.brand-mark{display:grid;place-items:center;width:43px;height:43px;border-radius:50%;background:#f4b64d;font-size:23px}nav{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:700}nav a:hover,.text-link:hover{color:#b66b2c}.nav-cta{background:#713e22;color:#fff;padding:12px 20px;border-radius:3px}.menu-toggle{display:none;background:none;border:0;font-size:25px}.hero{position:relative;overflow:hidden;min-height:590px;padding:78px 7%;display:grid;grid-template-columns:1fr 1.05fr;gap:55px;align-items:center;background:#754323;color:#fff8e9}.hero-copy{position:relative;z-index:1;max-width:570px}.eyebrow{font-size:10px;letter-spacing:3px;font-weight:700;color:#c47d35;margin:0 0 18px}.hero .eyebrow{color:#f7c46e}.hero h1,.section h2,.promo-band h2,.contact-copy h2{font:700 clamp(38px,5vw,64px)/1.06 "Playfair Display",serif;margin:0 0 20px}.hero h1 em,.promo-band h2 em{color:#ffc36c;font-style:normal}.hero-text{max-width:440px;color:#ead9c5;line-height:1.8;font-size:15px}.hero-actions{display:flex;align-items:center;gap:25px;margin:30px 0}.button{display:inline-block;padding:15px 22px;font-size:12px;font-weight:700;letter-spacing:.5px;border-radius:3px;transition:.2s}.button:hover{transform:translateY(-2px)}.button-light{background:#ffc36c;color:#422817}.button-dark{background:#713e22;color:#fff}.text-link{font-size:13px;font-weight:700}.text-link span{color:#ffc36c}.hero-note{font-size:11px;color:#e6d4c0}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#f7bd60;margin-right:8px}.hero-image-wrap{position:relative;z-index:1;transform:rotate(1deg)}.hero-image-wrap img{width:100%;display:block;max-height:450px;object-fit:cover;border:8px solid #fff0d7;box-shadow:18px 18px 0 #4e2d1b}.image-caption{font-size:9px;letter-spacing:2px;margin-top:20px;text-align:right;color:#f5d8ad}.hero-shape{position:absolute;border-radius:50%;background:#8d552e;opacity:.5}.shape-one{width:330px;height:330px;right:-140px;top:-200px}.shape-two{width:180px;height:180px;left:35%;bottom:-140px}.section{padding:95px 7%}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}.section h2,.contact-copy h2{font-size:clamp(34px,4vw,48px)}.section-heading>p{max-width:320px;color:#887767;line-height:1.7;font-size:13px;margin:0 0 20px}.menu-section{background:#fffaf1}.menu-tools{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:28px}.search-box{display:flex;align-items:center;gap:10px;background:white;border:1px solid #e7d8c5;padding:0 14px;width:min(340px,100%);height:45px}.search-box span{font-size:25px;color:#a56a37}.search-box input{border:0;outline:0;width:100%;font:13px "DM Sans",sans-serif;background:transparent}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid #dfcbb2;background:transparent;padding:10px 16px;font:700 11px "DM Sans",sans-serif;color:#68452c;cursor:pointer;border-radius:2px}.filter.active,.filter:hover{background:#754323;color:white;border-color:#754323}.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.menu-card{display:flex;gap:17px;padding:20px;background:#fff;border:1px solid #eee1d1;min-height:132px;transition:.2s}.menu-card:hover{border-color:#d6a15b;transform:translateY(-2px)}.food-icon{flex:0 0 58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#fff0d8;font-size:27px}.food-info{flex:1;min-width:0}.food-title{display:flex;justify-content:space-between;gap:12px;align-items:start}.food-title h3{font:700 16px "Playfair Display",serif;margin:2px 0 7px}.food-title b{white-space:nowrap;color:#9b5b27;font-size:13px}.food-info p{font-size:11px;line-height:1.6;color:#887767;margin:0 0 10px}.tag{font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#a36a34;font-weight:700}.no-results{padding:25px;text-align:center;color:#887767}.menu-footnote{font-size:10px;color:#9b8b7a;margin-top:22px}.promo-band{background:#efb85e;padding:52px 7%;display:flex;align-items:center;justify-content:space-between;gap:25px;color:#3e2819}.promo-band .eyebrow{color:#7a4b25}.promo-band h2{font-size:38px;margin-bottom:10px}.promo-band h2 em{color:#8b4c22}.promo-band p:last-child{font-size:13px;margin:0}.about-section{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;background:#fff}.about-photo{height:450px;overflow:hidden;box-shadow:15px 15px 0 #f2c16d}.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center 43%}.about-copy>p:not(.eyebrow){font-size:13px;line-height:1.9;color:#786b5e}.about-facts{display:flex;gap:28px;margin-top:32px;padding-top:25px;border-top:1px solid #eadbc7}.about-facts div{display:flex;flex-direction:column;gap:5px}.about-facts b{font:700 20px "Playfair Display",serif;color:#8e542a}.about-facts span{font-size:10px;color:#958474}.location-section{background:#f5ead9}.location-inner{padding-top:85px;padding-bottom:85px}.location-grid{display:grid;grid-template-columns:.8fr 1.2fr;background:#fff;min-height:370px}.location-card{padding:35px}.location-icon{font-size:27px;color:#b97837}.location-card h3{font:700 24px "Playfair Display",serif;margin:10px 0}.location-card>p{font-size:13px;color:#7f7164;line-height:1.7}.hours{margin:24px 0}.hours h4{font-size:11px;letter-spacing:1px;text-transform:uppercase}.hours p{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:#817365;border-bottom:1px solid #eee5d9;padding:9px 0}.hours b{color:#493323}.map-frame{min-height:370px}.map-frame iframe{border:0;width:100%;height:100%;min-height:370px}.contact-section{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;background:#fffaf1}.contact-copy>p:last-child{font-size:13px;line-height:1.8;color:#827366;max-width:360px}.social-list{border-top:1px solid #e9dac8}.social-list>a{display:flex;align-items:center;gap:15px;padding:20px 4px;border-bottom:1px solid #e9dac8}.social-icon{width:42px;height:42px;border-radius:50%;background:#2868c7;color:white;display:grid;place-items:center;font:bold 24px Arial}.social-icon.instagram{background:#bd5579;font-size:27px}.social-list small{display:block;font-size:9px;letter-spacing:2px;color:#9b8269;margin-bottom:4px}.social-list b{font:700 16px "Playfair Display",serif}.arrow{margin-left:auto;color:#a96b32}.contact-note{font-size:10px;line-height:1.6;color:#9a8b7b;padding:15px 0}footer{background:#422819;color:#e9d5bd;padding:25px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px}.footer-brand{font:700 19px "Playfair Display",serif;letter-spacing:1px;color:#ffc36c}@media(max-width:800px){.site-header{padding:0 5%;height:70px}.menu-toggle{display:block;color:#59351f}nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fffaf1;padding:20px 6%;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid #eadbc7}nav.open{display:flex}.nav-cta{text-align:center}.hero{grid-template-columns:1fr;padding:65px 6%;gap:38px}.hero h1{font-size:48px}.hero-image-wrap{max-width:650px}.section{padding:70px 6%}.section-heading{display:block}.section-heading>p{margin-top:10px}.menu-tools{align-items:stretch;flex-direction:column}.search-box{width:100%}.menu-grid{grid-template-columns:1fr}.about-section{grid-template-columns:1fr;gap:45px}.about-photo{height:380px}.location-grid{grid-template-columns:1fr}.map-frame,.map-frame iframe{min-height:320px}.contact-section{grid-template-columns:1fr;gap:25px}.promo-band{padding:42px 6%}}@media(max-width:480px){.hero h1{font-size:39px}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.filters{gap:6px}.filter{padding:9px 11px}.menu-card{padding:15px;gap:12px}.food-icon{flex-basis:48px;height:48px;font-size:23px}.food-title h3{font-size:14px}.promo-band{align-items:flex-start;flex-direction:column}.promo-band h2{font-size:32px}.about-facts{gap:16px}.about-facts b{font-size:17px}footer{flex-direction:column;align-items:flex-start;gap:9px}}
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("menuSearch");
+    const filterButtons = document.querySelectorAll(".filter");
+    const menuCards = document.querySelectorAll(".menu-card");
+    const categorySections = document.querySelectorAll(".category-section");
+    const noResults = document.getElementById("noResults");
+
+    let selectedCategory = "all";
+
+    function updateMenu() {
+
+        const searchText = searchInput.value.toLowerCase().trim();
+        let resultsFound = 0;
+
+        menuCards.forEach(function (card) {
+
+            const name = card.querySelector("h4").textContent.toLowerCase();
+            const description = card.querySelector("p").textContent.toLowerCase();
+            const category = card.getAttribute("data-category");
+
+            // Check if food matches the search
+            const searchMatch =
+                name.includes(searchText) ||
+                description.includes(searchText);
+
+            // Check if food matches the selected category
+            const categoryMatch =
+                selectedCategory === "all" ||
+                category === selectedCategory;
+
+            // Both conditions must be true
+            const showCard = searchMatch && categoryMatch;
+
+            card.hidden = !showCard;
+
+            // Highlight matching food
+            card.classList.toggle("search-match", showCard && searchText !== "");
+
+            // Highlight selected category
+            card.classList.toggle(
+                "category-selected",
+                showCard && selectedCategory !== "all"
+            );
+
+            if (showCard) {
+                resultsFound++;
+            }
+        });
+
+        // Hide empty category sections
+        categorySections.forEach(function (section) {
+
+            const visibleCards = section.querySelectorAll(
+                ".menu-card:not([hidden])"
+            );
+
+            section.hidden = visibleCards.length === 0;
+        });
+
+        // Display message if nothing matches
+        noResults.hidden = resultsFound !== 0;
+    }
+
+    // SEARCH FUNCTION
+    searchInput.addEventListener("input", updateMenu);
+
+    // CATEGORY BUTTON FUNCTION
+    filterButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            selectedCategory = button.getAttribute("data-filter");
+
+            // Update active button
+            filterButtons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            updateMenu();
+        });
+    });
+
+    // Display all food when page loads
+    updateMenu();
+
+});
